@@ -23,7 +23,7 @@ const Hero = () => {
           </h1>
 
           <p className="text-2xl md:text-3xl font-semibold mb-3">
-            Junior Backend / Full-Stack Developer
+            Backend / Full-Stack Developer
           </p>
 
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
